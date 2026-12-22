@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,11 @@
 
 <details>
 
+-   [`9e2391c`](https://github.com/stdlib-js/stdlib/commit/9e2391cda064a2766b47b0b4193d3d02cce2d085) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/skewness` [(#17795)](https://github.com/stdlib-js/stdlib/pull/17795) _(by Poorav Rastogi)_
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`4d61076`](https://github.com/stdlib-js/stdlib/commit/4d610768a05bf0ea858e38e65356e6c713f2a7ab) - **docs:** fix README equations in `stats/base/dists/beta` and `betaprime` [(#16222)](https://github.com/stdlib-js/stdlib/pull/16222) _(by Prashant Kumar Yadav)_
 -   [`f78712c`](https://github.com/stdlib-js/stdlib/commit/f78712caae7da9ab7bc2a8c7221b316307f67e8e) - **test:** migrate `stats/base/dists/beta/skewness` to ULP-based assertions [(#14606)](https://github.com/stdlib-js/stdlib/pull/14606) _(by Athan Reines)_
 -   [`b5b7b4c`](https://github.com/stdlib-js/stdlib/commit/b5b7b4cf9937655b9167cb0145394c787f36faeb) - **refactor:** add `isnan` guards [(#13362)](https://github.com/stdlib-js/stdlib/pull/13362) _(by Philipp Burckhardt)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
@@ -26,10 +31,12 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Poorav Rastogi
+-   Prashant Kumar Yadav
 
 </section>
 
